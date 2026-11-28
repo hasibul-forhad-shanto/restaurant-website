@@ -1,0 +1,1 @@
+const m=[{n:'Beef Burger',p:250},{n:'Chicken Burger',p:220},{n:'French Fries',p:120}];let t=0;document.getElementById('menu').innerHTML=m.map((x,i)=>`<p>${x.n} - ৳${x.p} <button onclick='add(${i})'>Order</button></p>`).join('');function add(i){t+=m[i].p;document.getElementById('t').textContent=t}
